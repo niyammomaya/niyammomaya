@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 MS ECE student at **Rutgers University** (GPA 3.67), specializing in Machine Learning with a Computer Engineering focus
+- 🎓 MS ECE student at **Rutgers University** (GPA 3.75), specializing in Machine Learning with a Computer Engineering focus
 - 💼 Previously a **Risk Technology Consultant at Ernst & Young India** — SAM pipelines, anomaly detection, ETL at scale
 - 📡 Embedded systems background: STM32, Raspberry Pi, FPGA, sensor fusion, I2C/SPI/UART/CAN
 - 📄 **IEEE CSPA 2023** published — climate change prediction via remote sensing & ML
